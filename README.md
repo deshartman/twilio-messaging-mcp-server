@@ -1,5 +1,7 @@
 # Twilio Messaging MCP Server
 
+[![MCPAmpel](https://img.shields.io/endpoint?url=https://mcpampel.com/badge/deshartman/twilio-messaging-mcp-server.json)](https://mcpampel.com/repo/deshartman/twilio-messaging-mcp-server)
+
 An MCP server for sending SMS messages via Twilio API. This server provides tools, resources, and prompts for interacting with the Twilio Messaging API.
 
 ## Features
